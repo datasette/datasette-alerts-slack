@@ -1,0 +1,38 @@
+[project]
+name = "datasette-alerts-slack"
+version = "0.1.0a1"
+description = ""
+readme = "README.md"
+authors = [{name = "Alex Garcia"}]
+license = "Apache-2.0"
+classifiers=[
+    "Framework :: Datasette"
+]
+requires-python = ">=3.10"
+dependencies = [
+    "datasette>=1a19",
+    "datasette-alerts>=0.0.1a7",
+]
+
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[project.urls]
+Homepage = "https://github.com/datasette/datasette-alerts-slack"
+Changelog = "https://github.com/datasette/datasette-alerts-slack/releases"
+Issues = "https://github.com/datasette/datasette-alerts-slack/issues"
+CI = "https://github.com/datasette/datasette-alerts-slack/actions"
+
+[project.entry-points.datasette]
+alerts_slack = "datasette_alerts_slack"
+
+[dependency-groups]
+dev = ["pytest", "pytest-asyncio"]
+
+[tool.pytest.ini_options]
+asyncio_mode = "strict"
+asyncio_default_fixture_loop_scope = "function"
+
+[tool.setuptools.package-data]
+datasette_alerts_slack = ["static/*", "templates/*"]
