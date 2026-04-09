@@ -11,7 +11,7 @@ classifiers=[
 requires-python = ">=3.10"
 dependencies = [
     "datasette>=1a19",
-    "datasette-alerts>=0.0.1a7",
+    "datasette-alerts>=0.0.1a8",
 ]
 
 [build-system]
